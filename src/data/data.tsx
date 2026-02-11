@@ -123,7 +123,7 @@ export const skills: SkillGroup[] = [
       },
       {
         name: 'SoapUI',
-        level: 7,
+        level: 10,
       },
     ],
   },
@@ -136,7 +136,7 @@ export const skills: SkillGroup[] = [
       },
       {
         name: 'Typescript',
-        level: 9,
+        level: 10,
       },
       {
         name: 'JavaScript',
@@ -153,11 +153,11 @@ export const skills: SkillGroup[] = [
       },
       {
         name: 'Python',
-        level: 7,
+        level: 10,
       },
       {
         name: 'Node.js',
-        level: 10,
+        level: 9,
       },
     ],
   },
@@ -170,11 +170,11 @@ export const skills: SkillGroup[] = [
       },
       {
         name: 'Oracle',
-        level: 7,
+        level: 8,
       },
       {
         name: 'Microsoft Access',
-        level: 5,
+        level: 9,
       },
     ],
   },
@@ -261,13 +261,14 @@ export const education: TimelineItem[] = [
     id: 1,
     items: [
       {
-        date: '2018-2023',
+        // date: '2018-2023',
         location: 'University of Alabama, Tuscaloosa, AL',
         title: 'Bachelor of Science in Commerce & Business Administration, Management Information Systems (MIS)',
         content: <p>Management Information Systems (MIS) is a dynamic blend of computer science and business disciplines. <br></br> 
           This major equips you with technical expertise in software development and data management while providing a strong foundation in key business areas like finance, accounting, management, operations, and business administration.</p>,
         skillsTitle: st,
         skills: "SQL • C# • React.js • JavaScript • TypeScript • Python • Stakeholder Relations • Business Administration",
+        includeDot: false,
       }
     ]
   }
@@ -298,8 +299,9 @@ export const experience: TimelineItem[] = [
         ),
         skillsTitle: st,
         skills: "SQL • C# • React.js • JavaScript • TypeScript • Python • Stakeholder Relations • Business Administration • API Testing",
+        includeDot: true,
       }
-    ]
+    ],
   },
   {
     id: 2,
@@ -354,8 +356,9 @@ export const experience: TimelineItem[] = [
         ),
         skillsTitle: st,
         skills: "HTML • CSS • React.js • JavaScript • PHP • RESTful API • Postman • CURL • Web Development • Web Maintanence",
+        includeDot: true,
       },
-    ]
+    ],
   },
   {
     id: 3,
@@ -380,6 +383,7 @@ export const experience: TimelineItem[] = [
         ),
         skillsTitle: st,
         skills: "Database Design • SQL • React.js • JavaScript • Python • C# • Django • Pandas • RESTful API • OAuth 2.0 • QuickBooks API • Postman • CURL",
+        includeDot: true,
       }
     ]
   },
@@ -405,8 +409,9 @@ export const experience: TimelineItem[] = [
         ),
         skillsTitle: st,
         skills: "SSMS • SQL • C# • HTML • CSS • JavaScript • Microsoft CORS",
+        includeDot: true
       }
-    ]
+    ],
   },
   {
     id: 5,
@@ -425,8 +430,9 @@ export const experience: TimelineItem[] = [
         ),
         skillsTitle: st,
         skills: "Cisco Call Manager • Active Directory • Information Technology • Print Logic • Tech Support",  
+        includeDot: true,
       }
-    ]
+    ],
   },
 ];
 

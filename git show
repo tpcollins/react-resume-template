@@ -1,0 +1,61 @@
+[33mcommit e57b0624e462058494e4bba4bb47a307422145c4[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mgrad-date-chg[m[33m)[m
+Author: tpcollins <tpcollins00@gmail.com>
+Date:   Wed Feb 11 14:25:54 2026 -0700
+
+    updating grad things
+
+ .eslintrc                                        |   148 [32m+[m[31m-[m
+ .github/FUNDING.yml                              |     8 [32m+[m[31m-[m
+ .gitignore                                       |    74 [32m+[m[31m-[m
+ .prettierrc                                      |    20 [32m+[m[31m-[m
+ LICENSE                                          |    42 [32m+[m[31m-[m
+ README.md                                        |   168 [32m+[m[31m-[m
+ next-env.d.ts                                    |    10 [32m+[m[31m-[m
+ next-sitemap.js                                  |    52 [32m+[m[31m-[m
+ next.config.js                                   |    78 [32m+[m[31m-[m
+ package-lock.json                                | 18844 [32m+++++++++++++++++++++++++++++++++++++++++++++++[m[31m------------------------------------------------[m
+ package.json                                     |   136 [32m+[m[31m-[m
+ postcss.config.js                                |    26 [32m+[m[31m-[m
+ public/site.webmanifest                          |    22 [32m+[m[31m-[m
+ src/components/Base.tsx                          |    16 [32m+[m[31m-[m
+ src/components/Icon/DribbbleIcon.tsx             |    76 [32m+[m[31m-[m
+ src/components/Icon/FacebookIcon.tsx             |    26 [32m+[m[31m-[m
+ src/components/Icon/GithubIcon.tsx               |    32 [32m+[m[31m-[m
+ src/components/Icon/Icon.tsx                     |    44 [32m+[m[31m-[m
+ src/components/Icon/InstagramIcon.tsx            |    44 [32m+[m[31m-[m
+ src/components/Icon/LinkedInIcon.tsx             |    26 [32m+[m[31m-[m
+ src/components/Icon/QuoteIcon.tsx                |    36 [32m+[m[31m-[m
+ src/components/Icon/StackOverflowIcon.tsx        |    30 [32m+[m[31m-[m
+ src/components/Icon/TwitterIcon.tsx              |    26 [32m+[m[31m-[m
+ src/components/Layout/Page.tsx                   |    80 [32m+[m[31m-[m
+ src/components/Layout/Section.tsx                |    34 [32m+[m[31m-[m
+ src/components/Sections/About.tsx                |    92 [32m+[m[31m-[m
+ src/components/Sections/Contact/ContactForm.tsx  |   256 [32m+[m[31m-[m
+ src/components/Sections/Contact/index.tsx        |   142 [32m+[m[31m-[m
+ src/components/Sections/Footer.tsx               |    74 [32m+[m[31m-[m
+ src/components/Sections/Header.tsx               |   284 [32m+[m[31m-[m
+ src/components/Sections/Hero.tsx                 |   122 [32m+[m[31m-[m
+ src/components/Sections/Portfolio.tsx            |   344 [32m+[m[31m-[m
+ src/components/Sections/Resume/ResumeSection.tsx |    36 [32m+[m[31m-[m
+ src/components/Sections/Resume/Skills.tsx        |    70 [32m+[m[31m-[m
+ src/components/Sections/Resume/TimelineCard.tsx  |    58 [32m+[m[31m-[m
+ src/components/Sections/Resume/index.tsx         |    82 [32m+[m[31m-[m
+ src/components/Sections/Testimonials.tsx         |   278 [32m+[m[31m-[m
+ src/components/Socials.tsx                       |    44 [32m+[m[31m-[m
+ src/config.ts                                    |    14 [32m+[m[31m-[m
+ src/data/data.tsx                                |   994 [32m++[m[31m---[m
+ src/data/dataDef.ts                              |   323 [32m+[m[31m-[m
+ src/globalStyles.scss                            |   102 [32m+[m[31m-[m
+ src/hooks/useDetectOutsideClick.ts               |    42 [32m+[m[31m-[m
+ src/hooks/useInterval.ts                         |    42 [32m+[m[31m-[m
+ src/hooks/useNavObserver.tsx                     |   120 [32m+[m[31m-[m
+ src/hooks/useWindow.ts                           |    64 [32m+[m[31m-[m
+ src/pages/_app.tsx                               |    30 [32m+[m[31m-[m
+ src/pages/_document.tsx                          |    48 [32m+[m[31m-[m
+ src/pages/index.tsx                              |    66 [32m+[m[31m-[m
+ src/types.d.ts                                   |    60 [32m+[m[31m-[m
+ stylelint.config.js                              |    32 [32m+[m[31m-[m
+ tailwind.config.js                               |    76 [32m+[m[31m-[m
+ tsconfig.json                                    |    62 [32m+[m[31m-[m
+ yarn.lock                                        |  9232 [32m++++++++++++++++++++++++[m[31m-----------------------[m
+ 54 files changed, 16681 insertions(+), 16606 deletions(-)

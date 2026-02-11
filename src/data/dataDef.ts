@@ -91,12 +91,13 @@ export interface PortfolioItem {
  * Resume section
  */
 export interface Item {
-  date: string;
+  date?: string;
   location: string;
   title?: string;
   content: JSX.Element;
   skillsTitle: string,
   skills: string;
+  includeDot: boolean;
 }
 
 export interface TimelineItem {
