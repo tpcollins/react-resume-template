@@ -10,6 +10,7 @@ import {
   SparklesIcon,
 } from '@heroicons/react/24/outline';
 
+// import GithubIcon from '../components/Icon/GithubIcon';
 import GithubIcon from '../components/Icon/GithubIcon';
 import LinkedInIcon from '../components/Icon/LinkedInIcon';
 import heroImage from '../images/header-background.webp';
@@ -63,11 +64,11 @@ export type SectionId = (typeof SectionId)[keyof typeof SectionId];
  */
 export const heroData: Hero = {
   imageSrc: heroImage,
-  name: `I'm Tristan Collins.`,
+  name: `Tristan Collins`,
   description: (
     <>
       <p className="prose-sm text-stone-200 sm:prose-base lg:prose-lg">
-        I am a Denver based <strong className="text-stone-100">Full Stack Software Engineer, Web Developer, Database Administrator,</strong> and avid snowboarder.
+        I am a Denver based <strong className="text-stone-100">aspiring Network Engineer with a background in application support, systems troubleshooting, and cloud-hosted infrastructure</strong>
       </p>
     </>
   ),
@@ -92,7 +93,7 @@ export const heroData: Hero = {
 export const aboutData: About = {
   profileImageSrc: profilepic,
   description: [
-    {text: 'I am a Denver-based developer and engineer with a deep passion for government work and crafting software solutions that empower local businesses. '},
+    {text: 'Aspiring Network Engineer with a background in application support, systems troubleshooting, and cloud-hosted infrastructure. Currently pursuing my Cisco CCNA while seeking opportunities in network operations, NOC, and data center infrastructure.'},
     // {text: 'My heart lies in web and app development, where I enjoy working with barebones HTML, CSS, and JavaScript, as well as React.js to build efficient and impactful applications.'},
     {text: 'When I’m not coding, you can find me on the slopes snowboarding and skiing, exploring the great outdoors through hiking, or indulging in a good whiskey tasting session.'},
   ],
@@ -102,7 +103,7 @@ export const aboutData: About = {
     {label: 'Nationality', text: 'American', Icon: FlagIcon},
     {label: 'Interests', text: 'Snowboarding, Alabama Football (Roll Tide!), Whiskey, and Horror Games', Icon: SparklesIcon},
     {label: 'Study', text: 'University of Alabama', Icon: AcademicCapIcon},
-    {label: 'Employment', text: 'Larimer County/Freelance Programmer', Icon: BuildingOffice2Icon},
+    {label: 'Employment', text: 'Larimer County/Freelance Consultant', Icon: BuildingOffice2Icon},
   ],
 };
 
@@ -111,53 +112,65 @@ export const aboutData: About = {
  */
 export const skills: SkillGroup[] = [
   {
-    name: 'API Tools',
+    name: 'Networking',
     skills: [
       {
-        name: 'Curl',
-        level: 8,
-      },
-      {
-        name: 'Postman',
+        name: 'TCP/IP',
         level: 10,
       },
       {
-        name: 'SoapUI',
-        level: 10,
+        name: 'VLANs',
+        level: 9,
       },
+      {
+        name: 'DNS',
+        level: 8
+      },
+      {
+        name: 'Routing & Switching',
+        level: 9
+      }
     ],
   },
   {
-    name: 'Frontend development',
+    name: 'Programming and Tools',
     skills: [
       {
-        name: 'React',
+        name: 'APIs',
         level: 10,
-      },
-      {
-        name: 'Typescript',
-        level: 10,
-      },
-      {
-        name: 'JavaScript',
-        level: 9,
-      },
-    ],
-  },
-  {
-    name: 'Backend development',
-    skills: [
-      {
-        name: 'C#',
-        level: 9,
       },
       {
         name: 'Python',
         level: 10,
       },
       {
-        name: 'Node.js',
+        name: 'JavaScript',
         level: 9,
+      },
+      {
+        name: 'C#',
+        level: 8,
+      },
+    ],
+  },
+  {
+    name: 'Hardware & Data Center',
+    skills: [
+      {
+        name: 'PC Hardware',
+        level: 9,
+      },
+      {
+        name: 'Rack & Stack',
+        level: 10,
+      },
+      {
+        name: 'Structured Cabling',
+        level: 8,
+      },
+      {
+        name: 'Fiber Basics',
+        level: 10,
       },
     ],
   },
