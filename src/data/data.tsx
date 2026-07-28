@@ -10,7 +10,6 @@ import {
   SparklesIcon,
 } from '@heroicons/react/24/outline';
 
-// import GithubIcon from '../components/Icon/GithubIcon';
 import GithubIcon from '../components/Icon/GithubIcon';
 import LinkedInIcon from '../components/Icon/LinkedInIcon';
 import heroImage from '../images/header-background.webp';
